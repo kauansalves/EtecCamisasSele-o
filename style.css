@@ -1,0 +1,78 @@
+@font-face {
+    font-family:nike;
+    src: url(futura.ttf);
+}
+*{
+    margin: 0;
+    box-sizing: border-box;
+
+}
+#mostruario{
+    padding-top: ;
+    padding: 100px;
+    width: 100vw;
+    min-height: 100vh;
+    background-color: white;
+    border:  ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    /* Ativando quebra de linha */
+    flex-wrap: wrap;
+    background-image: url(https://images.unsplash.com/photo-1574610758891-5b809b6e6e2e?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bW9udGFuaGFzJTIwJUMzJUEwJTIwbm9pdGV8ZW58MHx8MHx8fDA%3D);
+}
+.camisa{
+    height: 530px;
+    width: 500px;
+    border: solid 2px rgb(0, 0, 0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    /* Mudar direção do flex */
+    flex-direction: column;
+    transition: background-color 0.3s, transform 0.3;
+    background-color: white;
+    border-radius: 10px;
+}
+.camisa:hover{
+    background-color: white;
+    transform: scale(1.05);
+}
+.camisa img{
+    height: 80%;
+    width: 80%;
+    
+}
+
+
+
+    
+    .logo img{
+        width: 350px;
+        height: 150px;
+        margin: 15px;
+    }
+    .logo{
+        display: block;
+        margin: auto;
+        text-align: center;
+        background-color: white;
+        height: 180px;
+    }
+    h1, h2{
+        font-family: nike;
+    }
+    button{
+        font-family: nike;
+        transition: background-color 0.3s, transform 0.3;
+        background-color: white;
+    }
+    button:hover{
+        background-color: rgb(58, 180, 58);
+        transform: scale(1.05);
+    }
+    .nike h1{
+        
+    }
